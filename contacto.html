@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Herramientas El Yunque</title>
+  <meta name="description" content="Contáctanos: dirección, teléfono, correo, horarios de atención y formulario de contacto de Herramientas El Yunque.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/img/logo.svg" alt="Logotipo de Herramientas El Yunque">
+        <span class="logo-text">
+          <span class="brand">El <span>Yunque</span></span>
+          <span class="tagline">Herramientas &amp; Ferretería</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="breadcrumb">Inicio / Contacto</span>
+        <h1>Contáctanos</h1>
+        <p>Estamos para ayudarte a encontrar la herramienta correcta para tu proyecto.</p>
+      </div>
+    </section>
+
+    <section class="contacto">
+      <div class="container">
+        <div class="grid contacto-grid">
+
+          <!-- Información de contacto -->
+          <div class="contacto-info">
+            <h2 class="section-title" style="text-align:left">Información de contacto</h2>
+
+            <div class="info-list">
+              <div class="info-item">
+                <div class="info-icon"><img src="assets/img/icon-ubicacion.svg" alt="Ícono de ubicación"></div>
+                <div>
+                  <h4>Dirección</h4>
+                  <p>Av. de las Herramientas y Calle del Acero, Ambato, Tungurahua, Ecuador</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><img src="assets/img/icon-telefono.svg" alt="Ícono de teléfono"></div>
+                <div>
+                  <h4>Teléfono</h4>
+                  <p>+593 98 765 4321 &nbsp;|&nbsp; (03) 254 1122</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><img src="assets/img/icon-correo.svg" alt="Ícono de correo electrónico"></div>
+                <div>
+                  <h4>Correo electrónico</h4>
+                  <p>contacto@elyunque.com.ec</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><img src="assets/img/icon-reloj.svg" alt="Ícono de horario de atención"></div>
+                <div>
+                  <h4>Horario de atención</h4>
+                  <table class="horario-table">
+                    <tr><td>Lunes a viernes</td><td>08:00 - 18:00</td></tr>
+                    <tr><td>Sábados</td><td>08:30 - 14:00</td></tr>
+                    <tr><td>Domingos</td><td>Cerrado</td></tr>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="mapa-wrap" style="margin-top:30px;">
+              <img src="assets/img/mapa.svg" alt="Mapa ilustrativo con la ubicación de Herramientas El Yunque en Ambato">
+            </div>
+          </div>
+
+          <!-- Formulario visual -->
+          <div class="contacto-form">
+            <h2 class="section-title" style="text-align:left">Envíanos un mensaje</h2>
+            <p style="color:var(--color-text-muted);margin-bottom:24px;">Formulario informativo. Para una respuesta más rápida, escríbenos por WhatsApp o llámanos directamente.</p>
+
+            <form class="form-card" action="#" method="post">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nombre">Nombre completo</label>
+                  <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez">
+                </div>
+                <div class="form-group">
+                  <label for="telefono">Teléfono</label>
+                  <input type="tel" id="telefono" name="telefono" placeholder="09XXXXXXXX">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com">
+              </div>
+
+              <div class="form-group">
+                <label for="asunto">Asunto</label>
+                <select id="asunto" name="asunto">
+                  <option>Consulta sobre un producto</option>
+                  <option>Solicitud de cotización</option>
+                  <option>Garantía y soporte técnico</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos qué herramienta o proyecto necesitas..."></textarea>
+              </div>
+
+              <div class="checkbox-row">
+                <input type="checkbox" id="privacidad" name="privacidad">
+                <label for="privacidad">Acepto ser contactado por El Yunque respecto a mi consulta.</label>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">Enviar mensaje</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="logo">
+            <img src="assets/img/logo.svg" alt="Logotipo de Herramientas El Yunque">
+            <span class="logo-text">
+              <span class="brand">El <span>Yunque</span></span>
+            </span>
+          </a>
+          <p>Calidad y fuerza en cada trabajo. Tu ferretería de confianza en Ambato, Ecuador.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><img src="assets/img/icon-facebook.svg" alt="Facebook"></a>
+            <a href="#" aria-label="Instagram"><img src="assets/img/icon-instagram.svg" alt="Instagram"></a>
+            <a href="#" aria-label="WhatsApp"><img src="assets/img/icon-whatsapp.svg" alt="WhatsApp"></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categorías</h4>
+          <ul>
+            <li><a href="productos.html">Herramientas eléctricas</a></li>
+            <li><a href="productos.html">Herramientas manuales</a></li>
+            <li><a href="productos.html">Equipos de medición</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li>Av. de las Herramientas y Calle del Acero</li>
+            <li>Ambato, Ecuador</li>
+            <li>+593 98 765 4321</li>
+            <li>contacto@elyunque.com.ec</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Herramientas El Yunque. Todos los derechos reservados. Proyecto académico.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

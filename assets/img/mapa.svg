@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-label="Mapa ilustrativo de la ubicacion de la tienda en Ambato, Ecuador">
+  <rect width="600" height="320" fill="#ececea"/>
+  <g stroke="#d7d3c8" stroke-width="2">
+    <line x1="0" y1="60" x2="600" y2="60"/>
+    <line x1="0" y1="140" x2="600" y2="140"/>
+    <line x1="0" y1="220" x2="600" y2="220"/>
+    <line x1="0" y1="280" x2="600" y2="280"/>
+    <line x1="100" y1="0" x2="100" y2="320"/>
+    <line x1="220" y1="0" x2="220" y2="320"/>
+    <line x1="380" y1="0" x2="380" y2="320"/>
+    <line x1="480" y1="0" x2="480" y2="320"/>
+  </g>
+  <rect x="0" y="130" width="600" height="26" fill="#f2a71b" opacity="0.55"/>
+  <rect x="210" y="0" width="26" height="320" fill="#f2a71b" opacity="0.35"/>
+
+  <g transform="translate(300,150)">
+    <path d="M0 -46 C-20 -46 -34 -32 -34 -14 C-34 8 0 40 0 40 C0 40 34 8 34 -14 C34 -32 20 -46 0 -46 Z" fill="#e63946"/>
+    <circle cx="0" cy="-14" r="12" fill="#f6f5f2"/>
+  </g>
+
+  <text x="300" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#5a5f68">Av. de las Herramientas y Calle del Acero</text>
+</svg>
