@@ -33,12 +33,12 @@ Presentar la identidad, los productos/servicios y los canales de contacto de Her
 │   │   └── style.css        # Hoja de estilos general del sitio
 │   └── img/
 │       ├── logo.svg
-│       ├── banner.svg
+│       ├── banner.jpg
 │       ├── mapa.svg
 │       ├── icon-*.svg        # Íconos de contacto y redes sociales
 │       ├── valor-*.svg       # Íconos de la sección de valores
-│       ├── productos/        # Imágenes de cada producto
-│       └── equipo/           # Retratos ilustrados del equipo
+│       ├── productos/        # Fotografías de cada producto
+│       └── equipo/           # Fotografías del equipo
 └── README.md
 ```
 
@@ -52,5 +52,5 @@ No se utilizó WordPress, JavaScript, React, Bootstrap ni constructores visuales
 
 ## Despliegue
 
-- **Repositorio GitHub:** `https://github.com/<usuario>/<nombre-repositorio>` *(actualizar con el enlace real)*
-- **Sitio publicado en Azure App Service:** `https://<nombre-sitio>.azurewebsites.net` *(actualizar con la URL real)*
+- **Repositorio GitHub:** https://github.com/hugoguillen02-droid/tienda-herramientas-el-yunque
+- **Sitio publicado en Azure App Service:** https://tienda-herramientas-el-yunque2-enghgaa5bpfrfzac.eastus2-01.azurewebsites.net
